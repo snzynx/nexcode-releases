@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <!--
+    NexCode link-preview banner (1200x630).
+
+    Composition is deliberately asymmetric: the wordmark column sits on the left
+    third, a single vertical rule divides the canvas, and the logo badge anchors
+    the right half so no quadrant is left empty. Colour is restricted to the
+    product's own palette (obsidian base + cobalt accent) instead of a
+    blue-to-violet wash, which reads as generic AI output.
+  -->
+  <defs>
+    <linearGradient id="bgBase" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="58%" stop-color="#0a0c11"/>
+      <stop offset="100%" stop-color="#07090d"/>
+    </linearGradient>
+
+    <!-- One cobalt bloom anchored behind the badge; the only glow on the canvas. -->
+    <radialGradient id="glowCobalt" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(892 300) rotate(18) scale(430 400)">
+      <stop offset="0%" stop-color="#0055ff" stop-opacity="0.34"/>
+      <stop offset="62%" stop-color="#0055ff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0055ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="88" y1="210" x2="560" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c3d2e6"/>
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="0" y1="0" x2="96" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0055ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
+    <linearGradient id="dividerFade" x1="0" y1="120" x2="0" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="74%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hairTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="logoClip">
+      <path d="M100 6 C149 6 194 12 194 100 C194 188 149 194 100 194 C51 194 6 188 6 100 C6 12 51 6 100 6 Z"/>
+    </clipPath>
+
+    <filter id="softShadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="20" stdDeviation="30" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <!-- base canvas -->
+  <rect width="1200" height="630" fill="url(#bgBase)"/>
+  <rect width="1200" height="630" fill="url(#glowCobalt)"/>
+
+  <!-- top hairline -->
+  <rect x="0" y="0" width="1200" height="1.4" fill="url(#hairTop)"/>
+
+  <!-- vertical divider between the text column and the badge -->
+  <rect x="648" y="112" width="1.2" height="406" fill="url(#dividerFade)"/>
+
+  <!-- ── left column: brand + promise ───────────────────────────────────── -->
+
+  <!-- eyebrow: platform list as a quiet mono label, not decorative pills -->
+  <g font-family="'JetBrains Mono', ui-monospace, 'DejaVu Sans Mono', monospace" font-size="15"
+     fill="#7b8ca3" letter-spacing="1.6">
+    <text x="88" y="152">LOCAL-FIRST</text>
+    <circle cx="216" cy="147" r="2.6" fill="#3b4a5e"/>
+    <text x="236" y="152">LINUX</text>
+    <circle cx="316" cy="147" r="2.6" fill="#3b4a5e"/>
+    <text x="336" y="152">WINDOWS</text>
+    <circle cx="442" cy="147" r="2.6" fill="#3b4a5e"/>
+    <text x="462" y="152">ANDROID</text>
+  </g>
+
+  <!-- wordmark -->
+  <text x="84" y="288" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="104"
+        font-weight="800" letter-spacing="-5.2" fill="url(#titleGrad)">NexCode</text>
+
+  <!-- single accent rule under the wordmark -->
+  <rect x="90" y="318" width="96" height="5" rx="2.5" fill="url(#accentRule)"/>
+
+  <!-- one-line promise -->
+  <text x="88" y="382" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="25"
+        font-weight="500" fill="#93a4ba" letter-spacing="-0.2">AI coding agent &amp; code editor untuk setiap layar</text>
+
+  <!-- byline sits right under the promise so the eye reads it as a signature -->
+  <text x="88" y="424" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19"
+        font-weight="600" fill="#5f7085" letter-spacing="0.1">By Sanzzy</text>
+
+  <!-- ── right half: logo badge ─────────────────────────────────────────── -->
+
+  <g filter="url(#softShadow)">
+    <g transform="translate(724 165) scale(1.5)">
+      <g clip-path="url(#logoClip)">
+        <defs>
+          <linearGradient id="ogLgBody" x1="18" y1="8" x2="184" y2="194" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="50%" stop-color="#f3f5fa"/>
+            <stop offset="100%" stop-color="#e8eef7"/>
+          </linearGradient>
+          <linearGradient id="ogLgBlue" x1="10" y1="188" x2="190" y2="12" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#003dff"/>
+            <stop offset="48%" stop-color="#0055ff"/>
+            <stop offset="100%" stop-color="#146bff"/>
+          </linearGradient>
+          <linearGradient id="ogLgSheen" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
+            <stop offset="42%" stop-color="#ffffff" stop-opacity="0.08"/>
+            <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.28"/>
+          </linearGradient>
+          <linearGradient id="ogLgRim" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+            <stop offset="28%" stop-color="#38bdf8" stop-opacity="0.52"/>
+            <stop offset="68%" stop-color="#e879f9" stop-opacity="0.34"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.82"/>
+          </linearGradient>
+          <filter id="ogLgBlur" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="2.6"/>
+          </filter>
+        </defs>
+
+        <!-- Base frosted crystal glass surface -->
+        <rect x="0" y="0" width="200" height="200" fill="url(#ogLgBody)"/>
+
+        <!-- Chromatic aberration behind the mark -->
+        <path d="M42 74 H88 V44 H142 C148 44 152 48 152 54 V120 C152 126 148 130 142 130 H112 V158 H58 C52 158 48 154 48 148 V124 L82 104 H42 Z" transform="translate(-2.4, -0.4)" fill="#00e5ff" opacity="0.72"/>
+        <path d="M42 74 H88 V44 H142 C148 44 152 48 152 54 V120 C152 126 148 130 142 130 H112 V158 H58 C52 158 48 154 48 148 V124 L82 104 H42 Z" transform="translate(2.4, 0.8)" fill="#ff2bd6" opacity="0.58"/>
+
+        <!-- Core electric cobalt glyph -->
+        <path d="M42 74 H88 V44 H142 C148 44 152 48 152 54 V120 C152 126 148 130 142 130 H112 V158 H58 C52 158 48 154 48 148 V124 L82 104 H42 Z" fill="url(#ogLgBlue)"/>
+
+        <!-- Twin-pill cutout -->
+        <rect x="83" y="75" width="13" height="42" rx="6.5" fill="#f4f6fa"/>
+        <rect x="106" y="75" width="13" height="42" rx="6.5" fill="#f4f6fa"/>
+        <rect x="82.5" y="75" width="2" height="42" rx="1" fill="#00e5ff" opacity="0.38"/>
+        <rect x="117.5" y="75" width="2" height="42" rx="1" fill="#ff2bd6" opacity="0.32"/>
+
+        <!-- Liquid meniscus pools -->
+        <clipPath id="ogLgLiq">
+          <path d="M128 -8 C122 24 122 46 150 56 C172 64 190 78 208 88 V-8 Z M-8 118 C22 114 48 112 58 140 C66 164 62 184 72 208 H-8 Z"/>
+        </clipPath>
+        <g clip-path="url(#ogLgLiq)">
+          <rect x="0" y="0" width="200" height="200" fill="url(#ogLgBlue)"/>
+          <path d="M42 74 H88 V44 H142 C148 44 152 48 152 54 V120 C152 126 148 130 142 130 H112 V158 H58 C52 158 48 154 48 148 V124 L82 104 H42 Z" fill="#f4f7fc" opacity="0.96"/>
+          <ellipse cx="32" cy="166" rx="34" ry="20" fill="#60a5fa" opacity="0.36" filter="url(#ogLgBlur)"/>
+          <ellipse cx="168" cy="28" rx="32" ry="18" fill="#60a5fa" opacity="0.28" filter="url(#ogLgBlur)"/>
+        </g>
+
+        <!-- Dispersion streaks -->
+        <path d="M128 -8 C122 24 122 46 150 56 C172 64 190 78 208 88" stroke="#ff2bd6" stroke-width="2.8" fill="none" opacity="0.46" filter="url(#ogLgBlur)"/>
+        <path d="M-8 118 C22 114 48 112 58 140 C66 164 62 184 72 208" stroke="#00e5ff" stroke-width="3" fill="none" opacity="0.58" filter="url(#ogLgBlur)"/>
+
+        <!-- Squircle bevel -->
+        <path d="M100 6 C149 6 194 12 194 100 C194 188 149 194 100 194 C51 194 6 188 6 100 C6 12 51 6 100 6 Z" stroke="#00d4ff" stroke-width="5.5" fill="none" opacity="0.28" filter="url(#ogLgBlur)"/>
+        <path d="M100 16 C142 16 184 21 184 100 C184 179 142 184 100 184 C58 184 16 179 16 100 C16 21 58 16 100 16 Z" stroke="rgba(255,255,255,0.82)" stroke-width="2.4" fill="none"/>
+
+        <!-- Specular sheen -->
+        <ellipse cx="64" cy="38" rx="78" ry="32" transform="rotate(-24 64 38)" fill="url(#ogLgSheen)"/>
+
+        <!-- Iridescent rim -->
+        <path d="M100 6 C149 6 194 12 194 100 C194 188 149 194 100 194 C51 194 6 188 6 100 C6 12 51 6 100 6 Z" stroke="url(#ogLgRim)" stroke-width="4.4" fill="none"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- footer bar -->
+  <rect x="88" y="524" width="1024" height="1" fill="#ffffff" fill-opacity="0.075"/>
+
+  <g font-family="'JetBrains Mono', ui-monospace, 'DejaVu Sans Mono', monospace" font-size="16" fill="#546273">
+    <text x="88" y="566">nexcode.app</text>
+    <text x="1112" y="566" text-anchor="end">Local-first · SSE streaming · Rust core</text>
+  </g>
+
+  <!-- bottom accent -->
+  <rect x="0" y="626" width="1200" height="4" fill="url(#accentRule)" fill-opacity="0.7"/>
+</svg>
